@@ -1,28 +1,19 @@
 package il.ac.tau.cs.software1.riddle.a;
 
 /**
- * Do not change this code!
+- Question 7: change only the code inside printA().
  */
-public class B {
-	private int i;
-
-	public B(int i) {
-		this.i = i;
-		System.out.println("B");
-	}
-
-	private int getI() {
-		return i;
-	}
+public class A {
 	
-	public int getIPlus(){
-		return getI()+1;
-	}
+	private B b;
 	
-	public static void main(String[] args) {
-		int i = Integer.parseInt(args[0]);
-		B b = new B(i);
-		A a = new A(b);
-		a.printA();
+	public A(B b) {
+		this.b = b;
+	}
+
+	public void printA() {
+		System.out.println("A1");
+		System.out.println(b.getIPlus() - 1);
+		System.out.println("A2");
 	}
 }
