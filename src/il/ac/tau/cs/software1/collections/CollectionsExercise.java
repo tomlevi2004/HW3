@@ -14,8 +14,7 @@ public class CollectionsExercise {
 - @pre: mapsList != null && mapsList.size() > 0
 - @post: the given list and the maps in it are not changed
 	 */
-	public static Map<Character, Integer> processDicts(List>> mapsList) { // Question 14
-		Map<Character, Map<String, Integer>> counts = new HashMap<>();
+public static Map<Character, Integer> processDicts(List<Map<Character, Set<String>>> mapsList) { // Question 14		Map<Character, Map<String, Integer>> counts = new HashMap<>();
 
 		for (Map<Character, Set<String>> map : mapsList) {
 			for (Map.Entry<Character, Set<String>> entry : map.entrySet()) {
